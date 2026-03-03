@@ -1,5 +1,5 @@
 # main. py
-import grade
+import grades
 
 # Student Identity Configuration
 LAST_NAME = "Olarte"
